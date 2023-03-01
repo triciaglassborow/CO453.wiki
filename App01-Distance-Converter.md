@@ -5,9 +5,10 @@
 ## Testing
 ### Working
 ![](https://github.com/triciaglassborow/CO453/blob/master/ConsoleAppProject/Screenshots/Working.png)
-### Invalid Unit Selection
-Input:
+### Invalid Input Unit Selection
 ![](https://github.com/triciaglassborow/CO453/blob/master/ConsoleAppProject/Screenshots/wrong%20input%20unit.png)
+### Invalid Input Unit Selection
+
 ### Invalid Distance Input
 ### Unit Testing
 ### Valid Black Box
