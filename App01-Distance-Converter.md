@@ -4,6 +4,7 @@
 ### Class diagram
 ## Testing
 ### Working
+![](https://github.com/triciaglassborow/CO453/blob/master/ConsoleAppProject/Screenshots/Working.png)
 ### Invalid Unit Selection
 ### Invalid Distance Input
 ### Unit Testing
