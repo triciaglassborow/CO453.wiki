@@ -3,7 +3,7 @@
 ***
 
 ## Activity Diagram
-
+![](https://github.com/triciaglassborow/CO453/blob/master/ConsoleAppProject/Screenshots/activity%20diagram%20bmi.png)
 ## Class diagram
 
 # Testing
