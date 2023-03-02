@@ -15,7 +15,6 @@
 ![](https://github.com/triciaglassborow/CO453/blob/master/ConsoleAppProject/Screenshots/wrong%20input%20unit.png)
 ## Invalid Output Unit Selection
 ![](https://github.com/triciaglassborow/CO453/blob/master/ConsoleAppProject/Screenshots/Wrong%20output%20unit.png)
-## Unit Testing
 ## Valid Black Box
 
 | Test No | Test | Data Entered | Expected Result | Actual Result | Comments |
@@ -40,8 +39,8 @@
 
 ***
 
-* 
-* 
+* limitation: the input error message only come up if the wrong input is a number. any other character causes the program to stop
+* improvement: add rounding to the output, it will make the output more readable 
 * 
 *
 * 
