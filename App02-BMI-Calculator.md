@@ -5,7 +5,7 @@
 ## Activity Diagram
 ![](https://github.com/triciaglassborow/CO453/blob/master/ConsoleAppProject/Screenshots/activity%20diagram%20bmi.png)
 ## Class diagram
-
+![](https://github.com/triciaglassborow/CO453/blob/master/ConsoleAppProject/Screenshots/class%20diagram%20BMI.png)
 # Testing
 
 ***
