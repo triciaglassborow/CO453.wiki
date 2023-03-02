@@ -20,12 +20,12 @@
 
 | Test No | Test | Data Entered | Expected Result | Actual Result | Comments |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-1 | Feet to Miles | Feet = 10560 | 2 | 2 |
-2 | Feet to Metres | Feet = 6.56168 | 2 |
-3 | Miles to Feet | Miles = 2 | 10560 | 
-4 | Miles to Metres | Miles = 2 | 3218.69 |
-5 | Metres to Feet | Metres = 2 | 6.56168 |
-6 | Metres to Miles | Metres = 3218.69 | 2 |
+1 | Feet to Miles | Feet = 10560 | 2 | 2 | correct
+2 | Feet to Metres | Feet = 6.56168 | 2 | 1.9999950930303028 | correct when rounded
+3 | Miles to Feet | Miles = 2 | 10560 | 10560 | correct
+4 | Miles to Metres | Miles = 2 | 3218.69 | 3218.68 | 0.01 out
+5 | Metres to Feet | Metres = 2 | 6.56168 | 6.56169609902196 | 0.000016 out
+6 | Metres to Miles | Metres = 3218.69 | 2 | 2.0000062137273664 | correct when rounded
 
 ## Invalid Black Box
 # Evaluation
