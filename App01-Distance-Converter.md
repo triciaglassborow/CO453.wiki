@@ -28,6 +28,14 @@
 6 | Metres to Miles | Metres = 3218.69 | 2 | 2.0000062137273664 | correct when rounded
 
 ## Invalid Black Box
+| Test No | Test | Data Entered | Expected Result | Actual Result | Comments |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+| 1 | invalid input unit selected | 5 | error Message & repeat | error Message & repeat | correct
+| 2 | invalid input unit selected | y | error Message & repeat | terminal closes | incorrect
+| 3 | invalid output unit selected  | 3 | error Message & repeat | error Message & repeat | correct
+| 4 | invalid output unit selected  | h | error Message & repeat | terminal closes| incorrect
+| 5 | invalid distance | Miles = 1.0m | error Message & repeat | terminal closes | incorrect
+
 # Evaluation
 
 ***
