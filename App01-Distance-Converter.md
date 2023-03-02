@@ -5,6 +5,7 @@
 ## Activity Diagram
 ![](https://github.com/triciaglassborow/CO453/blob/master/ConsoleAppProject/Screenshots/activity%20diagram.png)
 ## Class diagram
+![](https://github.com/triciaglassborow/CO453/blob/master/ConsoleAppProject/Screenshots/Class%20diagram%20dc.png)
 # Testing
 
 ***
