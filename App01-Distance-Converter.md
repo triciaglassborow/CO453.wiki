@@ -42,6 +42,3 @@
 
 * limitation: the input error message only come up if the wrong input is a number. any other character causes the program to stop
 * improvement: add rounding to the output, it will make the output more readable 
-* 
-*
-* 
