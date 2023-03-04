@@ -11,9 +11,9 @@
 ***
 
 ## Working
-
+![](https://github.com/triciaglassborow/CO453/blob/master/ConsoleAppProject/Screenshots/bmi%20working.png)
 ## Invalid Input Unit Selection
-
+![](https://github.com/triciaglassborow/CO453/blob/master/ConsoleAppProject/Screenshots/Invalid%20input%20bmi.png)
 
 ## Valid Black Box
 ### Metric
