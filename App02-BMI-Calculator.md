@@ -23,13 +23,13 @@
 2 | Underweight max | Height = 160 Weight = 47.3 | 18.48 | 18.476562499999996 | correct
 3 | Normal min | Height = 1.60 Weight = 47.4 | 18.52 | 18.515624999999996 | correct
 4 | Normal  max | Height = 1.60 Weight = 63.6 | 24.84 | 24.843749999999996 | correct
-5 | overweight min | Height = 1.60 Weight = 63.7 | 6.56168 | 6.56169609902196 | 0.000016 out
-6 | overweight max | Height = 1.60 Weight = 76.5 | 2 | 2.0000062137273664 | correct when rounded
-7 | obese I min | Height = 1.60 Weight = 76.6 | 6.56168 | 6.56169609902196 | 0.000016 out
-8 | obese I max | Height = 1.60 Weight = 89.3 | 2 | 2.0000062137273664 | correct when rounded
-9 | obese II min | Height = 1.60 Weight = 89.4 | 6.56168 | 6.56169609902196 | 0.000016 out
-10 | obese II max | Height = 1.60 Weight = 102 | 2 | 2.0000062137273664 | correct when rounded
-11 | obese III min | Height = 1.60 Weight = 103| 6.56168 | 6.56169609902196 | 0.000016 out
+5 | overweight min | Height = 1.60 Weight = 63.8 | 24.92 | 24.921874999999993| correct
+6 | overweight max | Height = 1.60 Weight = 76.5 | 29.88 | 29.882812499999993 | correct
+7 | obese I min | Height = 1.60 Weight = 76.6 | 29.92 | 29.921874999999993 | correct
+8 | obese I max | Height = 1.60 Weight = 89.3 | 34.88 | 34.88281249999999 | correct
+9 | obese II min | Height = 1.60 Weight = 89.4 | 34.92 | 34.92187499999999 | correct
+10 | obese II max | Height = 1.60 Weight = 102 | 39.84 | 39.84374999999999 | correct
+11 | obese III min | Height = 1.60 Weight = 102 | 40.23 | 40.23437499999999 | correct
 
 ### Imperial
 | Test No | Test | Data Entered | Expected Result | Actual Result | Comments |
