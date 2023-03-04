@@ -19,8 +19,8 @@
 ### Metric
 | Test No | Test | Data Entered | Expected Result | Actual Result | Comments |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-1 | Underweight min | Height = 160 Weight = 45 | 17.58 | 17.578124999999996 | correct
-2 | Underweight max | Height = 160 Weight = 47.3 | 18.48 | 18.476562499999996 | correct
+1 | Underweight min | Height = 1.60 Weight = 45 | 17.58 | 17.578124999999996 | correct
+2 | Underweight max | Height = 1.60 Weight = 47.3 | 18.48 | 18.476562499999996 | correct
 3 | Normal min | Height = 1.60 Weight = 47.4 | 18.52 | 18.515624999999996 | correct
 4 | Normal  max | Height = 1.60 Weight = 63.6 | 24.84 | 24.843749999999996 | correct
 5 | overweight min | Height = 1.60 Weight = 63.8 | 24.92 | 24.921874999999993| correct
@@ -34,7 +34,7 @@
 ### Imperial
 | Test No | Test | Data Entered | Expected Result | Actual Result | Comments |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-1 | Underweight min | Feet = 10560 | 2 | 2 | correct
+1 | Underweight min | Height = 1.60 Weight = 45 | 2 | 2 | correct
 2 | Underweight max | Feet = 6.56168 | 2 | 1.9999950930303028 | correct when rounded
 3 | Normal min | Miles = 2 | 10560 | 10560 | correct
 4 | Normal  max | Miles = 2 | 3218.69 | 3218.68 | 0.01 out
