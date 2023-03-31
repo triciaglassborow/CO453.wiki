@@ -41,7 +41,21 @@
 ## Unlike Post
 ![](https://github.com/triciaglassborow/CO453/blob/master/ConsoleAppProject/Screenshots/App04%20Unlike%20Post%201.png)
 ![](https://github.com/triciaglassborow/CO453/blob/master/ConsoleAppProject/Screenshots/App04%20Unlike%20Post%202.png)
-## invalid Black Box Testing
+## Black Box Testing
+| Test | Data Entered | Expected Result | Actual Result | Comments |
+| ---- | ---- | ---- | ---- | ---- |
+| invalid selection input | 9 | error Message & repeat | terminal closes | incorrect
+| invalid selection input | y | error Message & repeat | terminal closes | incorrect
+| valid selection input  | 1 | message post | message post | correct
+| valid selection input  | 2 | photo post | photo post | correct
+| valid selection input  | 3 | view feed | view feed | correct
+| valid selection input  | 4 | display by username | display by username | correct
+| valid selection input  | 5 | add comment | add comment | correct
+| valid selection input  | 6 | remove post | remove post | correct
+| valid selection input  | 7 | like post | like post | correct
+| valid selection input  | 8 | unlike post | unlike post | correct
+| message input | hello | message post "hello" | message post "hello"| correct
+| 
 
 
 # Evaluation
