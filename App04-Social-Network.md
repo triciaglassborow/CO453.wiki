@@ -60,12 +60,19 @@
 | invalid username search input | abc (not a username) | nothing displayed, back to selection | nothing displayed, back to selection | correct
 | valid comment input | 3 | Comment added to post | Comment added to post | correct
 | invalid comment input | 10 | Comment not added, back to selection | terminal closes | incorrect
-| valid comment input | 3 | Comment added to post | Comment added to post | correct
+| valid remove post input | 3 | post removed | post removed | correct
+| invalid comment input | 10 | no post removed, back to selection | terminal closes | incorrect
+| valid like post input | 3 | post liked | post liked | correct
+| invalid like  input | 10 | no post liked, back to selection | terminal closes | incorrect
+| valid unlike post input | 3 | like removed | like removed | correct
+| invalid comment input | 10 | no like removed, back to selection | terminal closes | incorrect
 
 
 # Evaluation
 
 ***
 
-* 
-*  
+* no error check for selection, add comment, remove post, like and unlike.
+* no inheritance, a bit of code duplication.
+* posts get deleted after the terminal closes, they're not saved anywhere permanently
+* no unit testing 
