@@ -1,6 +1,15 @@
 #  Documentation
 
 ***
+## Features
+1. Adding Message Post
+1. Adding Photo Post
+1. Viewing Feed
+1. Viewing All Posts By Username
+1. Adding Comment
+1. Removing Post
+1. Liking Posts
+1. Un-liking Posts
 
 ## Case diagram
 
