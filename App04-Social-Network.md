@@ -55,7 +55,12 @@
 | valid selection input  | 7 | like post | like post | correct
 | valid selection input  | 8 | unlike post | unlike post | correct
 | message input | hello | message post "hello" | message post "hello"| correct
-| 
+| photo input | pic.png | photo post "[pic.png]" | photo post "[pic.png]" | correct
+| valid username search input | Tricia (a username) | Tricia's posts displayed | Tricia's posts displayed | correct
+| invalid username search input | abc (not a username) | nothing displayed, back to selection | nothing displayed, back to selection | correct
+| valid comment input | 3 | Comment added to post | Comment added to post | correct
+| invalid comment input | 10 | Comment not added, back to selection | terminal closes | incorrect
+| valid comment input | 3 | Comment added to post | Comment added to post | correct
 
 
 # Evaluation
